@@ -1,0 +1,81 @@
+**Python Programming Tasks:**
+Case Study Title: percentage of marks,pass and fail with grace marks, reverse order, result evaluation function
+USN:24BCAR0508
+    24BCAR0489
+    24BCAR0536
+    24BCAR0502
+    
+Name: SINCHANA BABU KULAL
+      RISHITHA
+      YUKTHI
+      SHRINIDHI
+      
+Algorithm:
+1. START
+2. ASSIGN THE VALUES FOR SUBJECTS MATHS, ENGLISH AND SCIENCE
+3. CALCULATE marks
+4. ASSIGN MAX, HERE THE MAXIMUM VALUE IS 300
+5. CALCULATE PERCENTAGE = (marks/ MAX)*100
+
+7. grace marks is added and then its checked if the student is passing or not
+8. reverse the number
+9. defined result evalutuation function
+
+
+Code:
+#1
+std_name = "rishi"
+maths1 = 65
+english1 = 80
+science1 = 66
+max = 300
+
+marks = maths1 + english1 + science1
+percentage = (marks/max)*100
+print("percentage is:", percentage)
+
+
+#2
+grace_marks=5
+pass_mark=120
+total=marks+grace
+if marks>=270:
+ print("Outstanding")
+elif marks>=210:
+ print("Excellent")
+elif marks>=pass_mark:
+ print("pass")
+elif total>=pass_mark:
+ print("pass with grace ")
+else:
+ print("Fail")
+ 
+ 
+#3
+ numberrr = 564
+ print(str(numberrr)[::-1])
+ 
+ 
+ 
+#4
+def result_evaluation(marks, pass_mark, total)
+if marks >= 270:
+    print("outstanding")
+elif marks>=210:
+     print("Excellent")
+elif marks>=pass_mark:
+     print("pass")
+elif total>=pass_mark:
+     print("pass with grace ")
+else:
+     print("Fail")
+
+
+Output:
+percentage is: 211
+
+excellent
+
+465
+
+excellent
